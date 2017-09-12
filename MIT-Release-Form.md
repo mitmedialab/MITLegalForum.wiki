@@ -5,7 +5,7 @@ The following (slightly adapted and corrected) content is from the standard "MIT
 # MIT RELEASE FORM
 
 I (We), the undersigned individual(s), grant Massachusetts Institute of Technology (“MIT”), located at 77 Massachusetts Avenue, Cambridge, Massachusetts, U.S.A., the perpetual, non-exclusive, royalty-free right and license to:
-* Record my participation and appearance on digital or film photography, video tape, audio tape, or any other medium (collectively, the **“Recordings”*).
+* Record my participation and appearance on digital or film photography, video tape, audio tape, or any other medium (collectively, the **“Recordings”**).
 * Use my name (or any fictional name), likeness, voice and biographical material in connection with these Recordings to be used only in or for MIT written, electronic, and web publications (**"Purpose"**).
 * Reproduce, distribute, publicly display and/or publicly perform, in print, electronic or any other medium, copies of the Recordings, in whole or in part. Grantor represents that he or she possesses all rights necessary to grant this permission for and in connection with the **Purpose**.
 
