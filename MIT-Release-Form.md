@@ -16,27 +16,20 @@ This release is governed in accordance with the laws of the Commonwealth of Mass
 
 ---------
 
+* Name(s): _________________________ 
+* Street: _________________________ 
+* City: _________________________ 
+* Country: _________________________ 
 
-* Name(s):
+**Signatures:**
 
-## Address
+Signature: _________________________ Signature Date:____________
 
-* Street: 
-* City: 
-* Country:
-
-## Signatures:
-
-* Signature:
-* Signature Date:
-
-**Witness** 
-
-* Witness Signature:
+* Witness Signature: _________________________ 
 
 
-**Consent**
+## Consent
 
 I am the parent or guardian of the minor named above and have the legal authority to execute the above release. I approve and waive any rights in this release.
 
-Parent/Guardian Signature (if under 18)
+Parent/Guardian Signature (if under 18):  _________________________ 
