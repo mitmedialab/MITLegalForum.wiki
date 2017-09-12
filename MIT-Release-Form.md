@@ -33,3 +33,14 @@ Signature: _________________________ Signature Date:____________
 I am the parent or guardian of the minor named above and have the legal authority to execute the above release. I approve and waive any rights in this release.
 
 Parent/Guardian Signature (if under 18):  _________________________ 
+
+
+
+--------------------------------
+
+
+# Potential Alternative Approaches
+
+The following short/simple release language has been used with a check box on Google Forms for registration at some MIT open events.
+
+* CHECK BOX: "I consent to the video recording and photography at any MIT Legal Forum meeting or event I participate in, and to the publication of this media after the event has concluded."
