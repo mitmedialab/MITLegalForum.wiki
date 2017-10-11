@@ -42,6 +42,16 @@ Potential Anchor Scenarios
 
 # AI Oriented Scenarios
 
+## AI to Support Indigent Litigants for Access to Justice
+
+* TBD
+
+## AI to Automate/Optimize Scheduling for Court System
+
+* TBD
+
+## AI to Find/Understand Law Relevant to Your Question
+
 * TBD
 
 ------------
