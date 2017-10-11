@@ -10,9 +10,9 @@ Potential Anchor Scenarios
 
 |           | People  | Activity    | Information | System       |
 |-----------|---------|-------------|-------------|--------------|
-| Business: | Roles   | Exchange    | Napkin      | Market       |
-| Legal:    | Parties | Transaction | Contract    | Multilateral |
-| Technical: | Actors  | Action      | Data        | Network      |
+| Business: | Name the Roles   | Name the Exchange    | The Napkin/Handshake      | Name the Market       |
+| Legal:    | Name the Parties | Name the Transaction | The Contract/Promise    | Name the Multilateral |
+| Technical: | Name the Actors  | Name the Action      | The File/Data        | Name the Network      |
 
 ## Bankruptcy with Assets Using Blockchain Collateral Registry
 
