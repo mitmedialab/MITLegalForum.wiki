@@ -20,11 +20,11 @@ Potential Anchor Scenarios
 
 * BLT Matrix
 
-|           | People  | Activity    | Information | System       |
-|-----------|---------|-------------|-------------|--------------|
-| Business: | Roles   | Exchange    | Napkin      | Market       |
-| Legal:    | Parties | Transaction | Contract    | Multilateral |
-| Technical: | Actors  | Action      | Data        | Network      |
+|           | People | Activity | Information | System |
+|-----------|--------|----------|-------------|--------|
+| Business: |        |          |             |        |
+| Legal:    |        |          |             |        |
+| Technical: |        |          |             |        |
 
 ## Peer to Peer MicroFinance Lending Using Blockchain Ledger
 
@@ -32,11 +32,11 @@ Potential Anchor Scenarios
 
 * BLT Matrix
 
-|           | People  | Activity    | Information | System       |
-|-----------|---------|-------------|-------------|--------------|
-| Business: | Roles   | Exchange    | Napkin      | Market       |
-| Legal:    | Parties | Transaction | Contract    | Multilateral |
-| Technical: | Actors  | Action      | Data        | Network      |
+|           | People | Activity | Information | System |
+|-----------|--------|----------|-------------|--------|
+| Business: |        |          |             |        |
+| Legal:    |        |          |             |        |
+| Technical: |        |          |             |        |
 
 ------------
 
